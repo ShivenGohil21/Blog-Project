@@ -1,0 +1,75 @@
+.read {
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  background-color: #f9f9f9; /* light app bg */
+  min-height: 100vh;
+}
+
+.readWrapper {
+  width: 100%;
+  max-width: 800px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.readTitle {
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.readImg {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.readInfo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  font-size: 1rem;
+  color: #666;
+}
+
+.readAuthor {
+  font-weight: 600;
+  color: #444;
+}
+
+.readDate {
+  font-style: italic;
+  text-align: center;
+  flex: 1;
+}
+
+.readDesc {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: #333;
+  margin-bottom: 30px;
+  white-space: pre-line; /* preserve line breaks */
+}
+
+.backHome {
+  display: inline-block;
+  text-decoration: none;
+  background: #0077ff;
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.backHome:hover {
+  background: #005fd1;
+}
